@@ -2620,6 +2620,145 @@
       })();
     </script>
 
+    <!-- GENKI I PATH -->
+
+    <div class="vys-path-header" id="vys-genki-path">
+      <h3>LỘ TRÌNH TIẾNG NHẬT GENKI I</h3>
+      <div>12 bài học từ làm quen tiếng Nhật đến giao tiếp sơ cấp · nền tảng JLPT N5 / CEFR A1</div>
+      <div class="vys-genki-note">Genki I là Tập I (Lessons 1–12). Theo phần giới thiệu trong sách, mục tiêu N4/A2 là sau khi học tiếp Genki II.</div>
+    </div>
+
+    <div class="vys-path-scroll" aria-label="Lộ trình 12 bài Genki I">
+      <div class="vys-path">
+        <div class="vys-path-line"></div>
+        <div class="vys-step" data-focus="Làm quen, giới thiệu bản thân, câu hỏi và sở hữu với の" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">01</div><div><strong>New Friends</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Mua sắm, từ chỉ định, đồ vật, số lượng và tính từ" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">02</div><div><strong>Shopping</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Hẹn hò, chia động từ, trợ từ, thời gian và tần suất" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">03</div><div><strong>Making a Date</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Buổi hẹn đầu, tồn tại và vị trí, thì quá khứ, lượng từ" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">04</div><div><strong>The First Date</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Chuyến đi Okinawa, tính từ, sở thích, lời rủ và đếm số" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">05</div><div><strong>A Trip to Okinawa</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Một ngày của Robert, thể て, nhờ vả, xin phép và nêu lý do" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">06</div><div><strong>A Day in Robert's Life</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Ảnh gia đình, thể ている, nối tính từ và đếm người" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">07</div><div><strong>Family Picture</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Tiệc nướng, thể ngắn, cách nói thân mật và câu trích dẫn" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">08</div><div><strong>Barbecue</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Kabuki, thể ngắn quá khứ, bổ nghĩa danh từ và giải thích với から" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">09</div><div><strong>Kabuki</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Kế hoạch nghỉ đông, so sánh, dự định và thay đổi trạng thái" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">10</div><div><strong>Winter Vacation Plans</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Sau kỳ nghỉ, mong muốn, liệt kê hành động và trải nghiệm" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">11</div><div><strong>After the Vacation</strong></div>
+        </div>
+        <div class="vys-step" data-focus="Cảm thấy không khỏe, んです, lời khuyên và nghĩa vụ" tabindex="0" aria-describedby="vysGenkiTooltip">
+          <div class="vys-step-dot">12</div><div><strong>Feeling Ill</strong></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vys-english8-tooltip-layer vys-genki-tooltip-layer" id="vysGenkiTooltipLayer">
+      <div class="vys-tooltip" id="vysGenkiTooltip" role="tooltip"></div>
+    </div>
+
+    <style>
+      #vys-genki-path .vys-genki-note {
+        margin-top: 8px;
+        max-width: 850px;
+        padding: 10px 13px;
+        border-left: 2px solid #ff9b54;
+        border-radius: 0 10px 10px 0;
+        background: rgba(255, 155, 84, .08);
+        color: #e9d2c2;
+        font-size: 12px;
+        line-height: 1.6;
+      }
+
+      #vys-genki-path + .vys-path-scroll .vys-step {
+        cursor: help;
+      }
+
+      #vys-genki-path + .vys-path-scroll .vys-step:focus-visible .vys-step-dot {
+        outline: 2px solid #71e6ff;
+        outline-offset: 4px;
+      }
+    </style>
+
+    <script>
+      (function () {
+        const path = document.querySelector('#vys-genki-path + .vys-path-scroll .vys-path');
+        const tooltipLayer = document.getElementById('vysGenkiTooltipLayer');
+        const tooltip = document.getElementById('vysGenkiTooltip');
+        if (!path || !tooltipLayer || !tooltip) return;
+
+        function escapeHTML(value) {
+          return String(value || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;')
+            .replace(/'/g, '&#039;');
+        }
+
+        function showTooltip(step) {
+          const number = step.querySelector('.vys-step-dot').textContent.trim();
+          const title = step.querySelector('strong').textContent.trim();
+          tooltip.innerHTML = `
+            <div class="vys-tooltip-time">GENKI I · LESSON ${escapeHTML(number)}</div>
+            <div class="vys-tooltip-title">${escapeHTML(title)}</div>
+            <div class="vys-tooltip-obj"><div>📚 Trọng tâm bài học:</div><div>${escapeHTML(step.dataset.focus)}</div></div>
+          `;
+
+          tooltip.classList.remove('vys-tooltip-left');
+          tooltipLayer.classList.add('is-visible');
+
+          const rect = step.getBoundingClientRect();
+          const tooltipRect = tooltip.getBoundingClientRect();
+          const gap = 18;
+          let left = rect.right + gap;
+          let top = rect.top - 10;
+
+          if (left + tooltipRect.width > window.innerWidth - 10) {
+            left = rect.left - tooltipRect.width - gap;
+            tooltip.classList.add('vys-tooltip-left');
+          }
+          left = Math.max(10, Math.min(left, window.innerWidth - tooltipRect.width - 10));
+          top = Math.max(10, Math.min(top, window.innerHeight - tooltipRect.height - 10));
+
+          tooltipLayer.style.left = left + 'px';
+          tooltipLayer.style.top = top + 'px';
+        }
+
+        function hideTooltip() {
+          tooltipLayer.classList.remove('is-visible');
+        }
+
+        path.querySelectorAll('.vys-step').forEach(function (step) {
+          step.addEventListener('mouseenter', function () { showTooltip(step); });
+          step.addEventListener('mouseleave', function () {
+            if (document.activeElement !== step) hideTooltip();
+          });
+          step.addEventListener('focus', function () { showTooltip(step); });
+          step.addEventListener('blur', hideTooltip);
+        });
+
+        window.addEventListener('resize', hideTooltip);
+      })();
+    </script>
+
     <!-- PATH -->
 
     <div class="vys-path-header">
